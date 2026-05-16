@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Somdatta Sikdar | iOS Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Somdatta Sikdar — iOS Developer with 3+ years of experience in Swift, SwiftUI, UIKit, and fintech app development.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <canvas id="particles-canvas"></canvas>
+
+        <!-- Animated glow orbs -->
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-orb hero-orb--3"></div>
+
+        <div class="hero-content">
+            <!-- Avatar with glow ring -->
+            <div class="hero-avatar-wrapper hero-anim hero-anim--1">
+                <div class="avatar-glow-ring"></div>
+                <div class="avatar-glow-ring avatar-glow-ring--outer"></div>
+                <div class="avatar-pulse"></div>
+                <img src="img/DSC_0065.jpg" alt="Somdatta Sikdar" class="hero-avatar">
+            </div>
+
+            <h1 class="hero-anim hero-anim--2">Hi, I'm Somdatta Sikdar <span class="wave">👋</span></h1>
+
+            <p class="hero-subtitle hero-anim hero-anim--3">iOS Developer building secure &amp; scalable fintech apps</p>
+
+            <div class="typed-wrapper hero-anim hero-anim--4">
+                <span class="typing"></span>
+            </div>
+
+            <div class="hero-buttons hero-anim hero-anim--5">
+                <a href="#projects" class="btn-hero-primary">
+                    🚀 View Projects
+                </a>
+                <a href="img/Som.pdf" class="btn-hero-glass" target="_blank">
+                    ⬇ Download Resume
+                </a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <a href="#about">
+                <div class="scroll-mouse">
+                    <div class="scroll-dot"></div>
+                </div>
+                <span class="scroll-text">Scroll</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>About Me</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        I'm <span class="highlight">Somdatta Sikdar</span>, an
+                        <span class="highlight">iOS Developer</span> with
+                        <span class="highlight">3+ years</span> of experience building
+                        scalable and secure mobile applications using
+                        <span class="highlight">Swift</span>,
+                        <span class="highlight">UIKit</span>, and
+                        <span class="highlight">SwiftUI</span>.
+                    </p>
+                    <p>
+                        Skilled in REST API integration, modular architecture, and SDK
+                        development. Experienced in Arabic localization (RTL) and
+                        performance optimization for fintech products.
+                    </p>
+                    <p>
+                        Passionate about building clean, maintainable, real-world apps
+                        that make a difference in users' everyday lives.
+                    </p>
+                </div>
+
+                <div class="about-text reveal" style="display: flex; flex-direction: column; justify-content: center;">
+                    <div
+                        style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-md); padding: 28px; backdrop-filter: blur(12px);">
+                        <h3 style="margin-bottom: 16px; font-size: 1.1rem;">Quick Facts</h3>
+                        <p><i class="fa-solid fa-user" style="color: var(--primary-light); margin-right: 8px;"></i>
+                            Somdatta Sikdar</p>
+                        <p><i class="fa-solid fa-briefcase" style="color: var(--primary-light); margin-right: 8px;"></i>
+                            iOS Developer</p>
+                        <p><i class="fa-solid fa-clock" style="color: var(--primary-light); margin-right: 8px;"></i> 3+
+                            Years Experience</p>
+                        <p><i class="fa-solid fa-location-dot"
+                                style="color: var(--primary-light); margin-right: 8px;"></i> Chennai, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ===== SKILLS ===== -->
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Skills & Technologies</h2>
+                <p>Tools and technologies I work with</p>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="skills-grid reveal"
+                style="max-width: 700px; margin: 0 auto; grid-template-columns: repeat(3, 1fr);">
+                <div class="skill-badge"><i class="fa-brands fa-swift"></i> Xcode</div>
+                <div class="skill-badge"><i class="fa-brands fa-swift"></i> Swift</div>
+                <div class="skill-badge"><i class="fa-solid fa-mobile-screen"></i> SwiftUI</div>
+                <div class="skill-badge"><i class="fa-solid fa-layer-group"></i> UIKit</div>
+                <div class="skill-badge"><i class="fa-solid fa-cubes"></i> MVVM Architecture</div>
+                <div class="skill-badge"><i class="fa-solid fa-cubes"></i> MVC Architecture</div>
+                <div class="skill-badge"><i class="fa-solid fa-plug"></i> REST APIs</div>
+                <div class="skill-badge"><i class="fa-brands fa-github"></i> GitHub</div>
+                <div class="skill-badge"><i class="fa-solid fa-language"></i> Localization</div>
+                <div class="skill-badge"><i class="fa-solid fa-arrows-spin"></i> Agile</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+<section class="experience" id="experience">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>Experience</h2>
+            <div class="title-line"></div>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <div class="timeline-card">
+                    <span class="timeline-date">Aug 2025 – Present</span>
+                    <h3>Al Rajhi & FAB</h3>
+                    <p class="company">FSS (P) Ltd</p>
+                    <ul>
+                        <li>Handled change requests (CRs) from banks, implementing updates and enhancements based on client requirements.</li>
+                        <li>Maintained UIKit-based iOS applications and handled API response errors to ensure smooth user experience.</li>
+                        <li>Added localization & performance improvements</li>
+                        <li>Built UPI SDK features</li>
+                        <li>Integrated CI/CD pipelines</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-card">
+                    <span class="timeline-date"> 2024 - 2025</span>
+                    <h3>PineLabs</h3>
+                    <p class="company">FSS (P) Ltd</p>
+                    <ul>
+                        <li>Improved UX & modular structure</li>
+                        <li>Built secure UPI transaction flows</li>
+                        <li>Developed SwiftUI components</li>
+                        <li>Implemented real-time validation</li>
+
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="timeline-item reveal">
+                <div class="timeline-card">
+                    <span class="timeline-date">Aug 2023 – Dec 2023</span>
+                    <h3>FAB BANK</h3>
+                    <p class="company">FSS (P) Ltd</p>
+                    <ul>
+                        <li>Developed reusable SwiftUI components to enhance maintainability and eliminate inconsistencies.</li>
+                        <li>Coordinated with design teams via Figma to adapt layouts.</li>
+                        <li>Applied Agile methodologies to streamline development and delivery.</li>
+                        <li>Designed and implemented full RTL architecture and Arabic localization.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Projects</h2>
+                <p>Some things I've built</p>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- FEATURED: FinSight -->
+                <a href="https://github.com/Somdatta23/FinSight" target="_blank" class="featured-project reveal"
+                    id="finsight-card">
+                    <div class="featured-content">
+                        <span class="featured-badge"><i class="fa-solid fa-star"></i> Featured Project</span>
+                        <h3>FinSight</h3>
+                        <p>
+                            FinSight is an AI-inspired personal finance iOS app built with SwiftUI and MVVM.
+                            It provides expense tracking, analytics, smart insights, and secure authentication using
+                            Firebase.
+                        </p>
+                        <ul class="featured-features">
+                            <li>Smart spending insights</li>
+                            <li>Interactive dashboard charts</li>
+                            <li>Category-based expense tracking</li>
+                            <li>User authentication with Firebase</li>
+                            <li>Dark theme UI with animations</li>
+                        </ul>
+                    </div>
+                    <div class="featured-side">
+                        <div class="featured-tech">
+                            <h4>Tech Stack</h4>
+                            <div class="featured-tech-tags">
+                                <span class="featured-tech-tag">iOS 17+</span>
+                                <span class="featured-tech-tag">Swift 5.9</span>
+                                <span class="featured-tech-tag">SwiftUI</span>
+                                <span class="featured-tech-tag">MVVM</span>
+                                <span class="featured-tech-tag">Firebase</span>
+                            </div>
+                        </div>
+                        <span class="featured-github-btn">
+                            <i class="fa-brands fa-github"></i> View on GitHub
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Get In Touch</h2>
+                <p>I'd love to hear from you</p>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info reveal">
+                    <h3>Let's work together</h3>
+                    <p>Feel free to reach out for collaborations, opportunities, or just a friendly hello!</p>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-item-text">
+                            <span>Email</span>
+                            <a href="mailto:somdatta2312@gmail.com">somdatta2312@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-item-text">
+                            <span>Phone</span>
+                            <a href="tel:+919382266301">+91 9382266301</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-item-text">
+                            <span>Location</span>
+                            <p>Chennai, India</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/somdatta-sikdar-6b5589195/" class="social-link"
+                            target="_blank" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Somdatta23" class="social-link" target="_blank" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:somdatta2312@gmail.com" class="social-link" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by Somdatta Sikdar with <span class="heart">♥</span></p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
